@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+outputs/
+models/
+*.pt
+*.log
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.mkv

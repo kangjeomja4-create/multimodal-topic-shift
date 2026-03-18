@@ -1,0 +1,12 @@
+streamlit
+torch
+numpy
+scikit-learn
+opencv-python
+librosa
+faster-whisper
+pyannote.audio
+openai
+youtube-transcript-api
+requests
+yt-dlp
